@@ -95,14 +95,14 @@ NOMINAL_PARAMS = {
     # -------------------------------------------------------------------------
     # Values of passenger time (CHF/person-hour)
     # -------------------------------------------------------------------------
-    "C_TT_CAR": 42.54,  # Car travel-time value, including peak congestion delay (CHF/person-hour).
-    "C_TT_PT": 26.52,  # PT in-vehicle time value (CHF/person-hour).
-    "C_TT_PT_WAITING": 26.52,  # Initial and transfer waiting-time value (CHF/person-hour).
-    "C_TT_PT_ACCESS": 26.52,  # PT access and egress walking/cycling time value (CHF/person-hour).
-    "C_TT_PT_TRANSFER": 26.52,  # Physical transfer-walking time value (CHF/person-hour); excludes waiting.
+    "C_TT_CAR": 26.14,  # Car travel-time value, including peak congestion delay (CHF/person-hour).
+    "C_TT_PT": 16.16,  # PT in-vehicle time value (CHF/person-hour).
+    "C_TT_PT_WAITING": 16.16,  # Initial and transfer waiting-time value (CHF/person-hour).
+    "C_TT_PT_ACCESS": 16.16,  # PT access and egress walking/cycling time value (CHF/person-hour).
+    "C_TT_PT_TRANSFER": 16.16,  # Physical transfer-walking time value (CHF/person-hour); excludes waiting.
     # Active-mode time is valued per person-hour, like PT/car passenger time.
-        "C_TT_BIKE": 35.0,  # Cycling value of time (CHF/person-hour)
-    "C_TT_WALK": 16.0,  # Walking value of time (CHF/person-hour)
+    "C_TT_BIKE": 27.83,  # Cycling value of time (CHF/person-hour)
+    "C_TT_WALK": 12.0,  # Walking value of time (CHF/person-hour)
 
     # -------------------------------------------------------------------------
     # Optional additional benefits (uncomment to include in appraisal)
@@ -419,24 +419,24 @@ STRUCTURAL_UNCERTAINTIES = {  # Distributions for selected general parameters; n
         "use": "sensitivity",
         "transient": False,
         "distribution": "uniform",
-        "minimum": 19.89,
-        "maximum": 33.15,
+        "minimum": 12.12,
+        "maximum": 20.2,
     },
     "C_TT_CAR": {  # Car value-of-time sensitivity, including congestion time.
         "category": "post_modelling",
         "use": "sensitivity",
         "transient": False,
         "distribution": "uniform",
-        "minimum": 31.91,
-        "maximum": 53.18,
+        "minimum": 19.61,
+        "maximum": 32.68,
     },
     "C_TT_BIKE": {  # Bike value-of-time sensitivity, including congestion time.
             "category": "post_modelling",
             "use": "sensitivity",
             "transient": False,
             "distribution": "uniform",
-            "minimum": 26.25,
-            "maximum": 43.75,
+            "minimum": 20.87,
+            "maximum": 34.79,
         },
     "CO2_VALUE_CHF_PER_TONNE": {  # Draw the reference-year value once (constant 2019 CHF/tonne CO2).
         # Triangular mode is the general reference value; the engine applies
