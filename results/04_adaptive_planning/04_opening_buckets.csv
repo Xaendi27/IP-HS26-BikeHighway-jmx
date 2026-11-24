@@ -1,9 +1,9 @@
 ﻿package,opening_cohort,n,percent
-Stage 1,No opening,28,14.0
-Stage 1,Early opening (≤ Y15),16,8.0
-Stage 1,Medium opening (Y16–Y25),127,63.5
-Stage 1,Late opening (> Y25),29,14.5
-Stage 2,No opening,35,17.5
-Stage 2,Early opening (≤ Y15),0,0.0
-Stage 2,Medium opening (Y16–Y25),109,54.5
-Stage 2,Late opening (> Y25),56,28.0
+Stage 1,No opening,20,10.0
+Stage 1,Early opening (≤ Y15),63,31.5
+Stage 1,Medium opening (Y16–Y25),107,53.5
+Stage 1,Late opening (> Y25),10,5.0
+Stage 2,No opening,25,12.5
+Stage 2,Early opening (≤ Y15),9,4.5
+Stage 2,Medium opening (Y16–Y25),133,66.5
+Stage 2,Late opening (> Y25),33,16.5

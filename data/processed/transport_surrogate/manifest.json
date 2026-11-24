@@ -371,7 +371,7 @@
     "test_004_stage2",
     "test_004_stage3"
   ],
-  "design_sha256": "b635b9da2eddd2ad1eda72c83183458c7c4abb89bed2c51c949727dfb3f478da",
+  "design_sha256": "2af08a51eee733b1a0caeddc4f174255d3122e7c3ab1d17ce60001d6ab1ce53b",
   "training_counts_by_stage": {
     "0": 25,
     "1": 25,
@@ -2981,7 +2981,7 @@
     "od_threshold": 0.0,
     "drive_occupancy": 1.14
   },
-  "source_fingerprint": "7c886cd152e3d338f2a1",
+  "source_fingerprint": "327f8d4586e2d2713014",
   "source_convergence_passed": true,
   "gp_diagnostics": {
     "mode": "pooled",
@@ -3054,10 +3054,10 @@
           8,
           9
         ],
-        "fit_seconds": 0.7263126000761986
+        "fit_seconds": 0.8529367999872193
       }
     },
-    "fit_seconds": 0.7263126000761986
+    "fit_seconds": 0.8529367999872193
   },
   "validation": {
     "od": {
@@ -3358,12 +3358,12 @@
       "passed": true,
       "checks": {
         "total_benefit_mae": {
-          "value": 821556.3131221612,
+          "value": 395776.728409942,
           "limit": 1000000.0,
           "passed": true
         },
         "total_benefit_p95_error": {
-          "value": 2060827.3070178982,
+          "value": 1004283.2565803765,
           "limit": 5000000.0,
           "passed": true
         },
@@ -3414,16 +3414,16 @@
         },
         "bike_time": {
           "n": 15,
-          "mean_reference": 5656379.651920799,
-          "mean_absolute_error": 3597.2973350048064,
-          "rmse": 4606.072805806354,
-          "nrmse": 0.00044820876858050703,
-          "median_absolute_relative_error": 0.0006392092167968374,
-          "max_absolute_relative_error": 0.0015053145619232408,
-          "material": true,
-          "mean_absolute_reference": 5656379.651920799,
+          "mean_reference": 4497629.87751303,
+          "mean_absolute_error": 2860.365280944109,
+          "rmse": 3662.4858910270764,
+          "nrmse": 0.0004482087685817538,
+          "median_absolute_relative_error": null,
+          "max_absolute_relative_error": null,
+          "material": false,
+          "mean_absolute_reference": 4497629.87751303,
           "error_limit_chf_per_year": 1000000.0,
-          "passed": true
+          "passed": null
         },
         "car_acc": {
           "n": 15,
@@ -3479,14 +3479,14 @@
         },
         "car_time": {
           "n": 15,
-          "mean_reference": 1822333.7443701387,
-          "mean_absolute_error": 1105417.153996865,
-          "rmse": 1513193.080986411,
-          "nrmse": 0.3554976659162351,
+          "mean_reference": 1119788.530273505,
+          "mean_absolute_error": 679257.2732834299,
+          "rmse": 929827.6242826607,
+          "nrmse": 0.3554976659162449,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 1831973.1489451209,
+          "mean_absolute_reference": 1125711.7563099344,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
@@ -3713,14 +3713,14 @@
         },
         "total": {
           "n": 15,
-          "mean_reference": 7176360.257342975,
-          "mean_absolute_error": 821556.3131221612,
-          "rmse": 1123882.952874289,
-          "nrmse": 0.09154614038839202,
-          "median_absolute_relative_error": 0.08311003502111644,
-          "max_absolute_relative_error": 0.31337174382548316,
+          "mean_reference": 5315065.268838326,
+          "mean_absolute_error": 395776.728409942,
+          "rmse": 540249.196391649,
+          "nrmse": 0.05706833334922041,
+          "median_absolute_relative_error": 0.050813524618525625,
+          "max_absolute_relative_error": 0.24604842407745517,
           "material": false,
-          "mean_absolute_reference": 7176360.257342975,
+          "mean_absolute_reference": 5315065.268838326,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
@@ -3822,12 +3822,12 @@
           },
           "total_cost": {
             "n": 5,
-            "mean_reference": 2687932523.1840887,
-            "mean_absolute_error": 1445697.3592275619,
-            "rmse": 1779014.2902607718,
-            "nrmse": 0.0012054555429801199,
-            "median_absolute_relative_error": 0.00047242074837293196,
-            "max_absolute_relative_error": 0.0009317874279765826
+            "mean_reference": 1819251918.0280647,
+            "mean_absolute_error": 843687.3269048214,
+            "rmse": 1035467.3208539616,
+            "nrmse": 0.001069652593312381,
+            "median_absolute_relative_error": 0.00041401097074776616,
+            "max_absolute_relative_error": 0.0008090509728377914
           },
           "walk_share": {
             "n": 5,
@@ -3896,12 +3896,12 @@
           },
           "total_cost": {
             "n": 5,
-            "mean_reference": 2678937420.3442335,
-            "mean_absolute_error": 742654.3851932049,
-            "rmse": 782678.0271440338,
-            "nrmse": 0.0005328601895608224,
-            "median_absolute_relative_error": 0.0002750174245136098,
-            "max_absolute_relative_error": 0.0005253229740268568
+            "mean_reference": 1814337438.1003368,
+            "mean_absolute_error": 437815.57074666023,
+            "rmse": 459558.36282858776,
+            "nrmse": 0.00047665836452409724,
+            "median_absolute_relative_error": 0.00023709088723220204,
+            "max_absolute_relative_error": 0.0004544804965721334
           },
           "walk_share": {
             "n": 5,
@@ -3970,12 +3970,12 @@
           },
           "total_cost": {
             "n": 5,
-            "mean_reference": 2685006449.4785066,
-            "mean_absolute_error": 609040.5861338138,
-            "rmse": 703868.0372901926,
-            "nrmse": 0.0004783232366448997,
-            "median_absolute_relative_error": 0.00017496939759463882,
-            "max_absolute_relative_error": 0.00040897474593448746
+            "mean_reference": 1817924838.051429,
+            "mean_absolute_error": 357916.0759622097,
+            "rmse": 415273.5064226441,
+            "nrmse": 0.00043003182472587455,
+            "median_absolute_relative_error": 0.00014758381139612118,
+            "max_absolute_relative_error": 0.0003590153735332042
           },
           "walk_share": {
             "n": 5,
@@ -4044,12 +4044,12 @@
           },
           "total_cost": {
             "n": 5,
-            "mean_reference": 2676870544.457877,
-            "mean_absolute_error": 431801.90806732175,
-            "rmse": 537418.8534991728,
-            "nrmse": 0.00036616664226242116,
-            "median_absolute_relative_error": 0.00015945873616415559,
-            "max_absolute_relative_error": 0.0002947218548807101
+            "mean_reference": 1813455223.3159099,
+            "mean_absolute_error": 254082.9082537651,
+            "rmse": 317439.8790952569,
+            "nrmse": 0.00032944823618563743,
+            "median_absolute_relative_error": 0.00014445427404642433,
+            "max_absolute_relative_error": 0.0002580655441025105
           },
           "walk_share": {
             "n": 5,
@@ -4097,13 +4097,13 @@
         "CROWDING_MAX": 3.0,
         "TRAIN_GROSS_TONNES": 375.0,
         "PT_TRAIN_KM_PEAK_STAGE0": 3414.6,
-        "C_TT_CAR": 42.54,
-        "C_TT_PT": 26.52,
-        "C_TT_PT_WAITING": 26.52,
-        "C_TT_PT_ACCESS": 26.52,
-        "C_TT_PT_TRANSFER": 26.52,
-        "C_TT_BIKE": 35.0,
-        "C_TT_WALK": 16.0,
+        "C_TT_CAR": 26.14,
+        "C_TT_PT": 16.16,
+        "C_TT_PT_WAITING": 16.16,
+        "C_TT_PT_ACCESS": 16.16,
+        "C_TT_PT_TRANSFER": 16.16,
+        "C_TT_BIKE": 27.83,
+        "C_TT_WALK": 12.0,
         "CAR_CO2_KG_PER_VEHICLE_KM": 0.139,
         "CAR_CO2_KG_PER_VEHICLE_KM_Y40": 0.05,
         "RAIL_ENERGY_WH_PER_GROSS_TONNE_KM": 30.0,
@@ -4138,17 +4138,17 @@
     },
     "passed": true
   },
-  "artifact_sha256": "4b0ca22ef82c116747ba5d45b83ef35ad6d2b3e1b469467cca8243f8aa67f033",
+  "artifact_sha256": "c5585ec48d6df6275b9406b7c03f714de75d239576976db688ecdc149a89cf64",
   "validation_data_sha256": "3bc5351e9fe1c2209270d98a8fdc8a7a71876502cdfcf6a3296ad1dddd91b9e5",
   "validation_passed": true,
   "validation_status": "passed",
-  "runtime_seconds": 3748.3359754000558,
+  "runtime_seconds": 620.4626002999721,
   "response_table": {
     "file": "response_table.npz",
     "schema": "transport_response_v1",
-    "fingerprint": "f1e2e01295d913350118",
-    "sha256": "2c3f903b462f6cb1ff29532636d7db4adae7f8fc2c5641fbde7b61acdef7d70c",
+    "fingerprint": "5591ac6f7d576b939b32",
+    "sha256": "e5e6249c5d5dbd0077553444842a7e82a172f6ba5fd19edba7ea2025ae6f6312",
     "n_conditions": 576,
-    "preparation_seconds": 401.58273460005876
+    "preparation_seconds": 448.07008630002383
   }
 }
