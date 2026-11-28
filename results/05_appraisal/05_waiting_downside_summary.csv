@@ -1,7 +1,7 @@
 ﻿comparator,population,scenario_count,mean_comparator_NPV_MCHF,mean_focus_NPV_MCHF,mean_NPV_improvement_MCHF,mean_loss_reduction_MCHF,mean_expenditure_saving_MCHF,fraction_higher_NPV,no_package_committed_scenarios,pending_opening_scenarios,pending_package_openings
-staged1,All scenarios,200,101.0010809419999,64.23391449352174,-36.767166448478164,-0.19455726503871118,11.578457456274528,0.0,19,3,3
+staged1,All scenarios,200,270.3567064575575,148.41983009181308,-121.93687636574442,-0.19455726503867482,15.56589074288152,0.0,19,3,3
 staged1,Comparator NPV < 0,0,,,,,,,0,0,0
 staged1,Comparator NPV < 0; no package committed,0,,,,,,,0,0,0
-static2,All scenarios,200,127.1874368792426,64.23391449352174,-62.95352238572086,-0.19455726503871118,22.141338065460832,0.0,19,3,3
+static2,All scenarios,200,305.7394266398313,148.41983009181308,-157.31959654801824,-0.19455726503867482,22.141338065460832,0.0,19,3,3
 static2,Comparator NPV < 0,0,,,,,,,0,0,0
 static2,Comparator NPV < 0; no package committed,0,,,,,,,0,0,0
