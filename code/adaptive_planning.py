@@ -302,7 +302,7 @@ def _describe_plan(spec: dict) -> str:
     parts = []
     if spec["initial_stage"]:
         parts.append(f"{stages.STATE_LABELS[spec['initial_stage']]} from Year 1")
-    for key, package in (("to1", "Stations"), ("to2", "Tunnel")):
+    for key, package in (("to1", "East section"), ("to2", "West section")):
         transition = spec[key]
         if transition is None:
             continue
